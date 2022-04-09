@@ -1,7 +1,7 @@
 # Burtle
 
 A Better TURTLE. Makes making games easier. <br><br>
-Documentation: https://daisied.github.io/
+Documentation & guide: https://daisied.github.io/burtle/
 
 ## Installation
 
