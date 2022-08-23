@@ -7,7 +7,7 @@ Documentation & guide: https://daisied.github.io/burtle/
 ## Installation
 
 ```Py
-pip install burtle
+pip install burtle 
 ```
 
 ## Basic example
